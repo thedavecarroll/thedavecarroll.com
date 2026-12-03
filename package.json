@@ -15,5 +15,8 @@
     "test:a11y": "hugo-validator test a11y",
     "test:ui": "hugo-validator test --ui",
     "validate:tests": "hugo-validator validate --only tests"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
